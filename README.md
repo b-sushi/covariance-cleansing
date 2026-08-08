@@ -2,10 +2,6 @@
 
 
 
-This project explores whether Random Matrix Theory (RMT) can improve covariance estimates used in minimum-variance portfolio construction.
-
-
-
 ## Method
 
 
